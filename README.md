@@ -25,6 +25,27 @@ Both spacecraft are included in v0.3.0. The release also includes FreeIVA config
 
 *Development screenshots.*
 
+## LK-T — Development progress (WIP)
+
+*December 5, 2026*
+
+Work has started on the **LK-T (Lunniy Korabl Tyazholiy / Лунный корабль тяжёлый — Heavy Lunar Spacecraft)**, based on the 1971 L3M lunar lander concept.
+
+The first exterior model features a larger two-crew cabin, twin recessed landing windows, an integrated passive Soyuz-compatible docking port, a side EVA hatch and a four-legged landing platform.
+
+The next steps are to refine the spacecraft's modular layout and develop a dedicated IVA with FreeIVA support. The lunar rover is outside the scope of this initial implementation.
+
+<details open>
+<summary>LK-T exterior views and scale comparison</summary>
+
+![LK-T exterior elevations](Screenshots/LK-T-exterior.webp)
+
+![LK-T and LK-M at the same scale](Screenshots/LK-T-scale-comparison.webp)
+
+</details>
+
+*Work-in-progress visual previews. LK-T is not included in the v0.3.0 release.*
+
 ## Installation
 
 1. Install [Tantares v28.0](https://github.com/Tantares/Tantares/tree/v28.0), [FreeIVA](https://github.com/FirstPersonKSP/FreeIva), [ModuleManager](https://github.com/sarbian/ModuleManager) and [B9PartSwitch](https://github.com/blowfishpro/B9PartSwitch), along with their dependencies.
@@ -36,7 +57,7 @@ Optional: TAC Life Support and Community Resource Pack. Dependencies are not bun
 ## Future plans
 
 - Continue polishing LK-M and LK-R based on feedback.
-- Explore spacecraft from the L3M program.
+- Develop LK-T and explore other spacecraft from the L3M program.
 - Eventually develop the **LEK (Lunniy Ekspeditsionniy Korabl / Лунный экспедиционный корабль — Lunar Expeditionary Spacecraft)**.
 
 These are plans, not release commitments.
