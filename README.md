@@ -27,24 +27,20 @@ Both spacecraft are included in v0.3.0. The release also includes FreeIVA config
 
 ## LK-T — Development progress (WIP)
 
-*December 5, 2026*
+*December 7, 2026*
 
-Work has started on the **LK-T (Lunniy Korabl Tyazholiy / Лунный корабль тяжёлый — Heavy Lunar Spacecraft)**, based on the 1971 L3M lunar lander concept.
+The **LK-T (Lunniy Korabl Tyazholiy / Лунный корабль тяжёлый — Heavy Lunar Spacecraft)** is a two-crew expeditionary lunar lander inspired by the 1971 L3M proposal. Its modular design consists of a crew cabin with recessed landing windows and a passive Soyuz-compatible docking port, an interchangeable propulsion module, and a detachable four-legged landing platform that remains on the lunar surface after liftoff.
 
-The first exterior model features a larger two-crew cabin, twin recessed landing windows, an integrated passive Soyuz-compatible docking port, a side EVA hatch and a four-legged landing platform.
+Two interchangeable variants of the propulsion module are planned for the expansion:
 
-The next steps are to refine the spacecraft's modular layout and develop a dedicated IVA with FreeIVA support. The lunar rover is outside the scope of this initial implementation.
+- **Block-ET (Tyazholiy / Тяжёлый — Heavy)** — an enclosed propulsion module inspired by the original LK's Block E. Its protective outer shell results in a higher dry mass and a slightly smaller propellant capacity.
+- **Block-EO (Oblegchyonniy / Облегчённый — Lightweight)** — an open-frame propulsion module with exposed spherical tanks and plumbing. Sensitive electronics are housed in protective containers, while the reduced structural mass and available space allow for a larger propellant capacity.
 
-<details open>
-<summary>LK-T exterior views and scale comparison</summary>
+Both variants share the same engine, RCS arrangement, mounting interfaces, crew cabin and landing platform. These are alternative design variants developed for the mod, rather than confirmed historical configurations.
 
-![LK-T exterior elevations](Screenshots/LK-T-exterior.webp)
+![LK-T with Block-ET and Block-EO — propulsion module comparison](Screenshots/LK-T%2007.12.2026.webp)
 
-![LK-T and LK-M at the same scale](Screenshots/LK-T-scale-comparison.webp)
-
-</details>
-
-*Work-in-progress visual previews. LK-T is not included in the v0.3.0 release.*
+*AI-assisted development illustration, not an in-game screenshot. LK-T is still in development and is not included in the v0.3.0 release.*
 
 ## Installation
 
