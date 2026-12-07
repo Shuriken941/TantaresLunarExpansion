@@ -40,7 +40,13 @@ Both variants share the same engine, RCS arrangement, mounting interfaces, crew 
 
 ![LK-T with Block-ET and Block-EO — propulsion module comparison](Screenshots/LK-T%2007.12.2026.webp)
 
-*AI-assisted development illustration, not an in-game screenshot. LK-T is still in development and is not included in the v0.3.0 release.*
+*AI-assisted development illustration, not an in-game screenshot.*
+
+![Block-ET and Block-EO — standalone propulsion module comparison](Screenshots/Block-E.webp)
+
+*Block-ET and Block-EO shown separately for comparison.*
+
+*LK-T is still in development and is not included in the v0.3.0 release.*
 
 ## Installation
 
