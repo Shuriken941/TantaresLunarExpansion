@@ -38,7 +38,7 @@ Two interchangeable variants of the propulsion module are planned for the expans
 
 Both variants share the same engine, RCS arrangement, mounting interfaces, crew cabin and landing platform. These are alternative design variants developed for the mod, rather than confirmed historical configurations.
 
-![LK-T with Block-ET and Block-EO — propulsion module comparison](Screenshots/LK-T%2007.12.2026.webp)
+![LK-T — landing platform separation sequence](Screenshots/LK-T-separation.webp)
 
 ![Block-ET and Block-EO — standalone propulsion module comparison](Screenshots/Block-E.webp)
 
