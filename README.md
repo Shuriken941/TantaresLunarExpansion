@@ -4,18 +4,21 @@ An unofficial expansion for Kerbal Space Program 1, inspired by historical Sovie
 
 ## Download
 
-**[Download v0.3.0 — first public pre-release](https://github.com/Shuriken941/TantaresLunarExpansion/releases/download/v0.3.0/TantaresLE-0.3.0.zip)** · [Release notes](https://github.com/Shuriken941/TantaresLunarExpansion/releases/tag/v0.3.0) · [All releases](https://github.com/Shuriken941/TantaresLunarExpansion/releases)
+**[Download v0.4.0 — LK-T Expedition](https://github.com/Shuriken941/TantaresLunarExpansion/releases/download/0.4.0/TantaresLE-0.4.0.7z)** · [Release notes](https://github.com/Shuriken941/TantaresLunarExpansion/releases/tag/0.4.0) · [All releases](https://github.com/Shuriken941/TantaresLunarExpansion/releases)
 
-Released December 3, 2026 · KSP 1.12.5
+Released December 13, 2026 · KSP 1.12.5
 
-Download the attached `TantaresLE-0.3.0.zip` asset, not GitHub's automatically generated source archives or the green Code button. This is an early pre-release; bugs and visual issues may still be present. Feedback is welcome!
+Download the attached `TantaresLE-0.4.0.7z` archive, not GitHub's automatically generated source archives or the green Code button.
+
+The archive includes an illustrated English LK-T crew operating manual. Reading it before your first expedition is highly recommended.
 
 ## Included spacecraft
 
 - **LK-M (Modifitsirovanniy / Модифицированный — Modified)** — a single-crew LK with an upper docking port and direct internal crew transfer using FreeIVA.
 - **LK-R (Rasshirenniy / Расширенный — Extended)** — a two-crew LK with an integrated inflatable habitation module and an independently deployable EVA airlock for longer lunar missions.
+- **LK-T (Lunniy Korabl Tyazholiy / Лунный корабль тяжёлый — Heavy Lunar Spacecraft)** — a two-crew expeditionary lunar lander inspired by the 1971 L3M proposal, with interchangeable propulsion modules and a dedicated interactive IVA.
 
-Both spacecraft are included in v0.3.0. The release also includes FreeIVA configurations, the chamber controller plugin and its C# source code, and optional TAC Life Support compatibility.
+All three spacecraft are included in the current release.
 
 ## Screenshots
 
@@ -25,46 +28,55 @@ Both spacecraft are included in v0.3.0. The release also includes FreeIVA config
 
 *Development screenshots.*
 
-## LK-T — Development progress (WIP)
+## LK-T — Expeditionary lunar lander
 
-*December 7, 2026*
+**Released in v0.4.0.**
 
-The **LK-T (Lunniy Korabl Tyazholiy / Лунный корабль тяжёлый — Heavy Lunar Spacecraft)** is a two-crew expeditionary lunar lander inspired by the 1971 L3M proposal. Its modular design consists of a crew cabin with recessed landing windows and a passive Soyuz-compatible docking port, an interchangeable propulsion module, and a detachable four-legged landing platform that remains on the lunar surface after liftoff.
+The LK-T features a two-crew cabin with recessed landing windows, a passive Soyuz-compatible SSVP docking port, a side EVA hatch and a detachable four-legged landing platform with animated legs and suspension. The landing platform remains on the lunar surface after liftoff.
 
-Two interchangeable variants of the propulsion module are planned for the expansion:
+### Propulsion modules
 
-- **Block-ET (Tyazholiy / Тяжёлый — Heavy)** — an enclosed propulsion module inspired by the original LK's Block E. Its protective outer shell results in a higher dry mass and a slightly smaller propellant capacity.
-- **Block-EO (Oblegchyonniy / Облегчённый — Lightweight)** — an open-frame propulsion module with exposed spherical tanks and plumbing. Sensitive electronics are housed in protective containers, while the reduced structural mass and available space allow for a larger propellant capacity.
+- **Block-ET (Tyazholiy / Тяжёлый — Heavy)** — an enclosed propulsion module inspired by the original LK's Block E, with a protective outer shell, higher dry mass and slightly smaller propellant capacity.
+- **Block-EO (Oblegchyonniy / Облегчённый — Lightweight)** — an open-frame propulsion module with exposed spherical tanks and pipework, lower dry mass and increased propellant capacity.
 
-Both variants share the same engine, RCS arrangement, mounting interfaces, crew cabin and landing platform. These are alternative design variants developed for the mod, rather than confirmed historical configurations.
+Both variants share the same engine, RCS arrangement, mounting interfaces, crew cabin and landing platform. These are alternative design variants developed for the mod rather than confirmed historical configurations.
 
 ![LK-T — landing platform separation sequence](Screenshots/LK-T-separation.webp)
 
 ![Block-ET and Block-EO — standalone propulsion module comparison](Screenshots/Block-E.webp)
 
-*Block-ET and Block-EO shown separately for comparison.*
+### Interactive cockpit
 
-*LK-T is still in development and is not included in the v0.3.0 release.*
+- Dedicated analogue-style pilot and flight engineer stations, functional controls, instruments and warning systems.
+- **VZOR** — docking and forward-view cameras with spacecraft and docking port selection.
+- **MechValya** — MechJeb 2 integration for ascent, orbit raising, landing, rendezvous and docking.
+- **FreeIVA** — functional hatches, internal crew transfer and folding seats.
+- **TAC Life Support** integration with oxygen and water recovery.
+- Interactive Elektronika-302 cassette recorder with Lonapse or Chatterer support.
+
+### Crew operating manual
+
+The release archive includes a **20-page illustrated English flight manual** covering cockpit controls, flight procedures, docking, life support and troubleshooting.
 
 ## Installation
 
-1. Install [Tantares v28.0](https://github.com/Tantares/Tantares/tree/v28.0), [FreeIVA](https://github.com/FirstPersonKSP/FreeIva), [ModuleManager](https://github.com/sarbian/ModuleManager) and [B9PartSwitch](https://github.com/blowfishpro/B9PartSwitch), along with their dependencies.
-2. Close KSP and back up your save. Download the ZIP from the release above.
-3. Extract the archive and copy `GameData/TantaresLunarExpansion` into your KSP `GameData` directory.
+1. Install [Tantares v28.0](https://github.com/Tantares/Tantares/tree/v28.0), [ModuleManager](https://github.com/sarbian/ModuleManager) and [B9PartSwitch](https://github.com/blowfishpro/B9PartSwitch), along with their dependencies.
+2. For the full LK-T cockpit experience, install FreeIVA, RasterPropMonitor (RPM), ASET Props and MechJeb 2. A compatible MAS/FDAI setup may be used for the FDAI instrument.
+3. Close KSP and back up your save. Download and extract the `TantaresLE-0.4.0.7z` archive.
+4. Copy the mod's `GameData/TantaresLunarExpansion` folder into your KSP `GameData` directory.
 
-Optional: TAC Life Support and Community Resource Pack. Dependencies are not bundled. No craft files are included in this package.
+Optional integrations: TAC Life Support and its dependencies, and Lonapse or Chatterer for the cassette recorder's voice exchange feature.
+
+Consult the included crew manual for the LK-T controls and recommended flight procedures.
 
 ## Future plans
 
-- Continue polishing LK-M and LK-R based on feedback.
-- Develop LK-T and explore other spacecraft from the L3M program.
-- Eventually develop the **LEK (Lunniy Ekspeditsionniy Korabl / Лунный экспедиционный корабль — Lunar Expeditionary Spacecraft)**.
+- Bug fixes, compatibility improvements and continued polishing of the existing spacecraft.
+- **LOS (Lunnaya Orbitalnaya Stantsiya / Лунная орбитальная станция — Lunar Orbital Station)** — a lunar orbital complex based on the LOK and a new **NO (Nauchnyy Otsek / Научный отсек — Scientific Module)**, designed for extended orbital research and habitation by a single kerbal.
+- **LPL (Lyogkiy Pilotiruemyy Lunokhod / Лёгкий пилотируемый луноход — Lightweight Crewed Lunar Rover)** — a compact lunar rover for the LK-T.
+- Additional life support equipment and systems in the original Tantares style.
 
-These are plans, not release commitments.
-
-![LEK concept reference](Screenshots/LEK-reference.webp)
-
-*LEK reference image, not an in-game model.*
+These are development plans, not release commitments.
 
 ## Credits and dependencies
 
