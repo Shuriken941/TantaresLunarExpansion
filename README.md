@@ -2,6 +2,8 @@
 
 An unofficial expansion for Kerbal Space Program 1, inspired by historical Soviet lunar spacecraft and the alternate-history TV series *Star City*, while preserving the original Tantares style.
 
+**[KSP Forum — Tantares Lunar Expansion](https://forum.kerbalspaceprogram.com/topic/232346-tantares-lunar-expansion/)** — development updates, discussion, suggestions and bug reports.
+
 ## Download
 
 **[Download v0.4.0 — LK-T Expedition](https://github.com/Shuriken941/TantaresLunarExpansion/releases/download/0.4.0/TantaresLE-0.4.0.7z)** · [Release notes](https://github.com/Shuriken941/TantaresLunarExpansion/releases/tag/0.4.0) · [All releases](https://github.com/Shuriken941/TantaresLunarExpansion/releases)
